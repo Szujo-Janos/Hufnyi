@@ -1,0 +1,420 @@
+body { background: #DDDDDD;padding:20px 10px; font:12px Verdana, Tahoma, sans-serif; overflow-y: scroll; }
+
+
+@media print {
+body:after { content: ""; }
+.noPrint { display:none; }
+.pagebreak { page-break-before: always; }
+
+table { page-break-inside:auto; }
+tr    { page-break-inside:avoid; page-break-after:auto; }
+thead { display:table-header-group; }
+tfoot { display:table-footer-group; }
+
+
+}
+
+
+#nyomtat { display: none; }
+
+    @media print
+    {
+    	#nem_nyomtat { display: none; }
+    	#nyomtat { display: block; }
+    }
+
+/*  */#preview{	position:absolute;	border:1px solid #ccc;	background:#333;	padding:5px;	display:none;	color:#fff;	}
+/*  */
+/* BUTTONS */.buttons a, .buttons button{
+    display:block;
+    float:none;
+    margin:0 7px 0 0;
+    background-color:#f5f5f5;
+    border:1px solid #dedede;
+    border-top:1px solid #eee;
+    border-left:1px solid #eee;    font-family:"Lucida Grande", Tahoma, Arial, Verdana, sans-serif;
+    font-size:100%;
+    line-height:130%;
+    text-decoration:none;
+    font-weight:bold;
+    color:#565656;
+    cursor:pointer;
+    padding:5px 10px 6px 7px; /* Links */
+    left:35%;
+	width:25%
+ 
+}
+
+.buttons button{
+    width:auto;
+    overflow:visible;
+    padding:4px 10px 3px 7px; /* IE6 */
+}
+.buttons button[type]{
+    padding:5px 10px 5px 7px; /* Firefox */
+    line-height:17px; /* Safari */
+}
+*:first-child+html button[type]{
+    padding:4px 10px 3px 7px; /* IE7 */
+}
+
+
+.buttons button img, .buttons a img{
+    margin:0 3px -3px 0 !important;
+    padding:0;	
+    width:16px;
+    height:16px;
+}
+
+
+/* STANDARD */button:hover, .buttons a:hover{
+    background-color:#dff4ff;
+    border:1px solid #c2e1ef;
+    color:#336699;
+}
+.buttons a:active{
+    background-color:#6299c5;
+    border:1px solid #6299c5;
+    color:#fff;
+}/* POSITIVE */button.positive, .buttons a.positive{
+    color:#529214;
+}
+.buttons a.positive:hover, button.positive:hover{
+    background-color:#E6EFC2;
+    border:1px solid #C6D880;
+    color:#529214;
+}
+.buttons a.positive:active{
+    background-color:#529214;
+    border:1px solid #529214;
+    color:#fff;
+}/* NEGATIVE */.buttons a.negative, button.negative{
+    color:#d12f19;
+}
+.buttons a.negative:hover, button.negative:hover{
+    background:#fbe3e4;
+    border:1px solid #fbc2c4;
+    color:#d12f19;
+}
+.buttons a.negative:active{
+    background-color:#d12f19;
+    border:1px solid #d12f19;
+    color:#fff;
+}
+
+a:link {text-decoration: none; color:#565656;}
+a:visited {text-decoration: none; color:#565656;}
+a:active {text-decoration: none; color:#565656;}
+a:hover {text-decoration: none; color: red;}
+
+
+
+
+.myFloatBar{
+   top:0;
+   left:0;
+   width:100%;
+   position:fixed;
+   background-color:#dff4ff;
+	zoom: 1;
+        filter: alpha(opacity=80);
+        opacity: 0.8;
+}
+@media print {
+.myFloatBar{
+display:none;
+}
+}
+
+
+.myFloatBarLent{
+
+	Position: fixed;
+      Width: 100%;
+      Bottom: 0;
+      Height: 25px;
+   left:0;
+   width:100%;
+   background-color:#dff4ff;
+	zoom: 1;
+        filter: alpha(opacity=80);
+        opacity: 0.8;
+}
+@media print {
+.myFloatBarLent{
+display:none;
+}
+}
+
+
+
+div.centered{
+    display:block;
+
+    /*set the div in the center of the screen*/
+    position:absolute;
+    top:50%;
+    left:35%;
+    width:350px;
+  }
+
+.div-table{display:table; border:1px solid #003399;}
+.div-table-caption{display:table-caption;}
+.div-table-row{display:table-row;}
+.div-table-col{display:table-cell; padding: 5px; border: 0px solid #003399;}
+
+
+.info, .kimutatas, .kimutatas_no, .kimutatas_nagyobb, .success, .warning, .error, .validation {
+border: 1px solid;
+margin: 10px 0px;
+padding:15px 10px 15px 20px;
+background-repeat: no-repeat;
+background-position: 10px center;
+}
+.info {
+color: #00529B;
+background-color: #BDE5F8;
+background-image: url('kepek/info.png');
+}
+.kimutatas_nagyobb {
+font-size:80%;
+}
+.kimutatas_footer {
+font-size:80%;
+}
+.kimutatas, .kimutatas_no, .kimutatas_nagyobb {
+color: #000;
+border: 1px solid;
+background-color:#dff4ff;
+	zoom: 1;
+        filter: alpha(opacity=80);
+        opacity: 0.8;
+}
+.esetkezeles {
+color: #000;
+border: 1px solid;
+margin: 5px 0px;
+padding:5px 5px 5px 5px;
+background-repeat: no-repeat;
+background-position: 10px center;
+width:630px;
+background-color:#dff4ff;
+	zoom: 1;
+        filter: alpha(opacity=80);
+        opacity: 0.8;
+}
+.success {
+color: #4F8A10;
+background-color: #DFF2BF;
+background-image:url('kepek/success.png');
+}
+.warning {
+color: #D8000C;
+background-color: #FFBABA;
+background-image: url('kepek/villogo.gif');
+}
+.error {
+color: #D8000C;
+background-color: #FFBABA;
+background-image: url('kepek/error.png');
+}
+
+
+
+/* tutorial */
+
+
+
+input[readonly] {background: buttonface;}
+
+div#my-timer{
+	width: 400px;
+	background-color: #dff4ff; 
+	margin:  0 auto;
+	text-align: center;
+	padding:5px 0px 5px 0px;
+
+.styled-select select {
+   background: transparent;
+   width: 268px;
+   padding: 5px;
+   font-size: 16px;
+   border: 1px solid #ccc;
+   height: 34px;
+}
+ #popup {
+    /* Necessary: */
+    position: absolute;
+    display: none;
+    z-index: 10;
+
+    /* Additional styling: */
+    width: 136px;
+    font-size: xx-small;
+    background-color: #eee;
+    border: 1px dotted #ece;
+    opacity: .85;
+    filter: alpha(opacity=85);
+  }
+#alsobar{
+width: 98.5%;
+position: fixed;
+bottom: 0px;
+background: #18f8f8;
+text-align: center;
+}
+
+ .clear
+        {
+        	clear:both;
+        }
+        
+        .leftDiv
+        {
+        	float:left;
+        }
+        
+        .mainDiv
+        {
+        	margin:5px;
+        	height:200px;
+        }
+        
+        .rightDiv
+        {
+        	float:right;
+        }
+        
+        .showDiv
+        {
+        	float:left;
+        	margin-right:5px;
+        	height:200px;
+        	background-color:Silver;
+        }
+        
+        .slideDiv
+        {
+        	background-color:Teal;
+        	height:200px;
+        	position:absolute;
+        	float:left;
+        	z-index:100;
+        }
+#errmsg { color:red; }
+
+.mymenu option {
+    color: red;
+}
+
+.kep {
+  
+    border:1px solid #;
+-webkit-border-radius: 20px;
+-moz-border-radius: 20px;
+border-radius: 20px;  
+    
+}
+
+
+
+
+
+
+#page-wrap							{ width: 800px; margin: 80px auto; } 
+* 									{ margin: 0; padding: 0; }
+body								{ font: 14px Helvetica, Sans-Serif; } 
+#page-wrap							{ width: 800px; margin: 80px auto; } 
+a									{ text-decoration: none; }
+ul									{ list-style: none; }
+p                                   { margin: 15px 0; }
+
+/* 
+	LEVEL ONE
+*/
+ul.dropdown                         { position: relative; }
+ul.dropdown li                      { font-weight: bold; float: left; zoom: 1; background: #dbeeff; }
+ul.dropdown a:hover		            { color: #000; }
+ul.dropdown a:active                { color: #4c98ed; }
+ul.dropdown li a                    { display: block; padding: 4px 8px; border-right: 1px solid #4c98ed; color: #4c98ed; }
+ul.dropdown li:last-child a         { border-right: none; } /* Doesn't work in IE */
+ul.dropdown li.hover,
+ul.dropdown li:hover                { background: #bde5f8; color: black; position: relative; }
+ul.dropdown li.hover a              { color: black; }
+
+
+/* 
+	LEVEL TWO
+*/
+ul.dropdown ul 						{ width: 220px; visibility: hidden; position: absolute; top: 100%; left: 0; }
+ul.dropdown ul li 					{ font-weight: normal; background: #fafafa; color: #000; 
+									  border-bottom: 1px solid #dbeeff; float: none; }
+									  
+                                    /* IE 6 & 7 Needs Inline Block */
+ul.dropdown ul li a					{ border-right: none; width: 100%; display: inline-block; } 
+
+/* 
+	LEVEL THREE
+*/
+ul.dropdown ul ul 					{ left: 100%; top: 0; }
+ul.dropdown li:hover > ul 			{ visibility: visible; }
+
+
+/* üzenet jelölés*/
+
+ 
+/*
+Above, the asterisk selects all elements in the HTML document and rests the margin and padding. This ensures that any of the annoying "default" margin and paddings a browser might have will be reset to zero. */
+
+#noti_container {
+    position:relative;     /* This is crucial for the absolutely positioned element */
+    border:1px solid blue; /* This is just to show you where the container ends */
+    width:16px;
+    height:16px;
+}
+.noti_bubble {
+    position:absolute;    /* This breaks the div from the normal HTML document. */
+    top: -6px;
+    right:-6px;
+    padding:1px 2px 1px 2px;
+    background-color:red; /* you could use a background image if you'd like as well */
+    color:white;
+    font-weight:bold;
+    font-size:0.55em;
+
+    /* The following is CSS3, but isn't crucial for this technique to work. */
+    /* Keep in mind that if a browser doesn't support CSS3, it's fine! They just won't have rounded borders and won't have a box shadow effect. */
+    /* You can always use a background image to produce the same effect if you want to, and you can use both together so browsers without CSS3 still have the rounded/shadow look. */
+    border-radius:30px;
+    box-shadow:1px 1px 1px gray;
+}
+
+
+.btn1{padding:10px 15px;background:#4479BA;color:#FFF!important;}.btn2,.btn3,.btn4{padding:10px 15px;background:#4479BA;color:#FFF!important;-webkit-border-radius:4px;-moz-border-radius:4px;border-radius:4px;border:solid 1px #20538D;text-shadow:0 -1px 0 rgba(0,0,0,0.4);-webkit-box-shadow:inset 0 1px 0 rgba(255,255,255,0.4),0 1px 1px rgba(0,0,0,0.2);-moz-box-shadow:inset 0 1px 0 rgba(255,255,255,0.4),0 1px 1px rgba(0,0,0,0.2);box-shadow:inset 0 1px 0 rgba(255,255,255,0.4),0 1px 1px rgba(0,0,0,0.2);-webkit-transition-duration:0.2s;-moz-transition-duration:0.2s;transition-duration:0.2s;}.btn3:hover,.btn4:hover{background:#356094;border:solid 1px #2A4E77;text-decoration:none;}.btn4{-webkit-user-select:none;-moz-user-select:none;-ms-user-select:none;user-select:none;cursor:pointer}.btn4:active{background:#2E5481;border:solid 1px #203E5F;-webkit-box-shadow:inset 0 1px 4px rgba(0,0,0,0.6);-moz-box-shadow:inset 0 1px 4px rgba(0,0,0,0.6);box-shadow:inset 0 1px 4px rgba(0,0,0,0.6);}
+
+
+
+.noti_Container {
+    position:relative;
+    width:16px;
+    height:16px;
+	cursor: pointer;
+}
+.noti_bubble {
+    position:absolute;
+    top: -8px;
+    right:-6px;
+    padding-right:2px;
+    background-color:red;
+    color:white;
+    font-weight:bold;
+    font-size:0.80em;
+    
+    border-radius:2px;
+    box-shadow:1px 1px 1px gray;
+}
+
+P {transition: color 200ms ease;}
+
+/* The class "Blink" is set to be transparent*/
+P.blink {color:transparent;}

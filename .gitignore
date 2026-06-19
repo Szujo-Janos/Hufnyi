@@ -1,0 +1,32 @@
+# Runtime/generated data
+/upload/*
+!/upload/.gitkeep
+/upload_files/*
+!/upload_files/.gitkeep
+/upload_pic/*
+!/upload_pic/.gitkeep
+/generated-reports/*
+!/generated-reports/.gitkeep
+/napi-mentes/*
+!/napi-mentes/.gitkeep
+
+# Backups / database dumps
+*.sql
+*.sqlite
+*.db
+*.bak
+*.zip
+*.rar
+*.7z
+*.tar
+*.gz
+
+# Local/private config
+.env
+*.local.php
+
+# OS/editor noise
+.DS_Store
+Thumbs.db
+*.log
+*.tmp

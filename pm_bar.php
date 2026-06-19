@@ -1,0 +1,1 @@
+<br><center><b><p><a href="pm_inbox.php">Bejövõ üzenetek</a> | <a href="pm_compose.php">Üzenet írása</a> | <a href="pm_sent.php">Elküldött üzenetek</a><p><?php echo "$pm_count"." üzenet a 100-ból  |  Postafiók telítettsége "."$percent"."%"; ?></p></b></center><br>

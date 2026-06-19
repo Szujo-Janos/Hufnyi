@@ -1,0 +1,54 @@
+@media print {
+.noPrint {
+    display:none;
+}
+
+
+body { background: #fff;padding:20px 10px; font:9px Verdana, Tahoma, sans-serif; overflow-y: scroll; }
+a:link {text-decoration: none; color:#000;}
+a:visited {text-decoration: none; color:#000;}
+a:active {text-decoration: none; color:#000;}
+a:hover {text-decoration: none; color: #000;}
+
+
+.info, .kimutatas, .success, .warning, .error, .validation {
+border: 1px solid;
+margin: 10px 0px;
+padding:10px 10px 10px 20px;
+background-repeat: no-repeat;
+background-position: 10px center;
+color: #000;
+background-color:#fff;
+	zoom: 1;
+        filter: alpha(opacity=100);
+        opacity: 1;
+
+}
+.kimutatas_no {
+border: 0px solid;
+font-size:6px;
+margin: 10px 0px;
+padding:10px 10px 10px 10px;
+background-repeat: no-repeat;
+background-position: 10px center;
+color: #000;
+background-color:#fff;
+	zoom: 1;
+        filter: alpha(opacity=100);
+        opacity: 1;
+
+}
+}
+
+
+@media print {
+.myFloatBar{
+display:none;
+}
+}
+
+@media print {
+.myFloatBarLent{
+display:none;
+}
+}
