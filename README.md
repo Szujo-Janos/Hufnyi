@@ -122,24 +122,6 @@ This archive demonstrates experience with:
 - long-term maintenance of a growing legacy system,
 - turning institutional paper workflows into software.
 
-## Modernization note
-
-A modern version of this system should be rebuilt rather than patched directly. A safe rewrite would use a current framework and architecture, for example:
-
-- Laravel or another modern backend framework,
-- migrations and typed data models,
-- ORM/prepared queries,
-- modern password hashing,
-- role-based authorization,
-- structured audit logging,
-- GDPR-aware data handling,
-- isolated private file storage,
-- automated tests,
-- modern PDF/export generation,
-- clean separation between domain logic, controllers, views, and assets.
-
-The legacy source can still be useful as a reference for workflows, modules, report requirements, and domain structure.
-
 ## License
 
 No open-source license is included by default. All rights remain with the original author unless a license is added later.
